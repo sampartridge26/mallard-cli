@@ -22,7 +22,8 @@ mallard init
 
 You'll be asked whether you already have a Mallard token, or whether to generate a fresh anonymous one. The token is saved to:
 
-- `~/.config/mallard/config.json` on Linux and macOS (or `$XDG_CONFIG_HOME/mallard/config.json` if set)
+- `~/Library/Preferences/mallard/config.json` on macOS
+- `~/.config/mallard/config.json` on Linux (or `$XDG_CONFIG_HOME/mallard/config.json` if set)
 - `%APPDATA%\mallard\config.json` on Windows
 
 The file is written with `0600` permissions on Unix so only your user account can read it.
